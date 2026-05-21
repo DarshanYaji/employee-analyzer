@@ -19,4 +19,4 @@ Analyze company organizational structure to identify:
 
 ## 📂 Input File
 
-CSV format:
+CSV format
